@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "a8fffCzCGQc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\abina\\BackendMastery\\BackendMastery.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abina\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\abina\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
